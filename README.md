@@ -25,7 +25,21 @@ The data is factual and community-maintained — contributions welcome via PR.
 
 ## Quick start
 
-```python
-import pandas as pd
-df = pd.read_parquet("data/species.parquet")
-df[df["water_need"] == "low_water_needs"].head()
+Python:
+
+    import pandas as pd
+    df = pd.read_parquet("data/species.parquet")
+    df[df["water_need"] == "low_water_needs"].head()
+
+Or on Hugging Face:
+
+    from datasets import load_dataset
+    ds = load_dataset("homoplantus/plantascore-species")
+
+## Contributing
+
+Found a missing species or a wrong value? Open an issue or send a PR against `data/species.csv` — please keep one row per species and stable IDs. Releases are versioned (`v1.0.0`, …); see `CHANGELOG.md`.
+
+## License
+
+Data: [ODbL 1.0](LICENSE). Export script: MIT. If you reuse the dataset, please attribute "Plantascore, an initiative by HomoPlantus" and share derivatives under the same license.
