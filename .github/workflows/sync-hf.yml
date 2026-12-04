@@ -1,0 +1,46 @@
+name: Sync dataset to Hugging Face
+
+# Mirrors every published dataset release (tag v*.*.*) of this repo to the
+# Hugging Face dataset homoplantus/plantascore-data. Dataset releases are
+# created by layerzzzio/plantdata_sql's release workflow.
+#
+# Requires the HF_TOKEN Actions secret on this repo: a Hugging Face token
+# (hf_...) with write access to the homoplantus/plantascore-data dataset.
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  sync-hf:
+    name: Mirror release to Hugging Face
+    if: startsWith(github.ref_name, 'v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install huggingface_hub
+
+      - name: Sync release to Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO: homoplantus/plantascore-data
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          python scripts/sync_to_hf.py
+
+      - name: Summary
+        run: |
+          echo "Mirrored dataset release ${{ github.ref_name }} to https://huggingface.co/datasets/homoplantus/plantascore-data"
