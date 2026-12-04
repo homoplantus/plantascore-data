@@ -1,0 +1,16 @@
+{
+  "dataset_version": "1781dd983ba7",
+  "source_release": "v1.4.4",
+  "generated_at": "2026-12-04T16:06:17+00:00",
+  "source_schema": "dbt_prod_public_export",
+  "tables": {
+    "public_plantascore_species": {
+      "rows": 4180,
+      "csv_sha256": "2b67a154314225c30dbf940e260885a51f5d3ef3a752d00ffa0fd6f16448b5c1"
+    },
+    "public_plantascore_field_values": {
+      "rows": 40,
+      "csv_sha256": "4ade59ae9e8055ee85deb02802844810bd4fe491e21682167cbe83825635ebdb"
+    }
+  }
+}

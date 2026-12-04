@@ -16,3 +16,7 @@ One row per species with identity and the six Plantascore inputs
 final Plantascore and a `plantascore_partial` flag; plus the allowed
 values for every score input field. No user, listing, event, image or
 descriptive plant data is included.
+
+## Latest release
+
+- Dataset version: `1781dd983ba7` (data changed vs previous publish), source release (plantdata_sql): `v1.4.4` — see `RELEASE.md` for row counts and generation time.
