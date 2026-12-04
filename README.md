@@ -8,7 +8,7 @@ The data is factual and community-maintained — contributions welcome via PR.
 
 - **Live product & docs:** [homoplantus.com](https://homoplantus.com)
 - **Initiative page:** [plantascore.com](https://plantascore.com)
-- **License:** [ODbL 1.0](LICENSE) — free to use and share, with attribution and share-alike
+- **License:** [CC BY 4.0](LICENSE) — free to use and share, with attribution
 - **Cite as:** see `CITATION.cff` (archived with a DOI on Zenodo)
 
 ## Contents
@@ -42,7 +42,7 @@ Found a missing species or a wrong value? Open an issue or send a PR against `da
 
 ## License
 
-Data: [ODbL 1.0](LICENSE). Export script: MIT. If you reuse the dataset, please attribute "Plantascore, an initiative by HomoPlantus" and share derivatives under the same license.
+Data: [CC BY 4.0](LICENSE). Export script: MIT. If you reuse the dataset, please attribute "Plantascore, an initiative by HomoPlantus".
 
 ## Latest release
 
