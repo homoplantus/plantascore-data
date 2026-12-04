@@ -24,8 +24,8 @@ configs:
 
 - Dataset version: `v1.1.0`
 - Content hash: `1781dd983ba7`
-- Source release (plantdata_sql): `v1.4.6`
-- Generated at (UTC): 2026-12-04T16:36:08+00:00
+- Source release (plantdata_sql): `v1.4.7`
+- Generated at (UTC): 2026-12-04T16:41:28+00:00
 - Source: `dbt_prod_public_export` schema of the plantdata production database
 
 ## Tables
