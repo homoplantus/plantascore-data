@@ -1,8 +1,6 @@
 {
   "content_hash": "1781dd983ba7",
-  "source_release": "v1.4.8",
-  "generated_at": "2026-12-04T16:44:56+00:00",
-  "source_schema": "dbt_prod_public_export",
+  "generated_at": "2026-12-04T16:58:00+00:00",
   "tables": {
     "public_plantascore_species": {
       "rows": 4180,
