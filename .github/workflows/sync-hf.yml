@@ -10,6 +10,9 @@ name: Sync dataset to Hugging Face
 on:
   release:
     types: [published]
+  # Manual re-sync from the default branch, e.g. after the release card was
+  # regenerated without a data change (no new release tag was created).
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -17,7 +20,7 @@ permissions:
 jobs:
   sync-hf:
     name: Mirror release to Hugging Face
-    if: startsWith(github.ref_name, 'v')
+    if: startsWith(github.ref_name, 'v') || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
