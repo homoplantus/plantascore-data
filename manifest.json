@@ -1,7 +1,7 @@
 {
-  "dataset_version": "1781dd983ba7",
-  "source_release": "v1.4.4",
-  "generated_at": "2026-12-04T16:06:17+00:00",
+  "content_hash": "1781dd983ba7",
+  "source_release": "v1.4.5",
+  "generated_at": "2026-12-04T16:14:04+00:00",
   "source_schema": "dbt_prod_public_export",
   "tables": {
     "public_plantascore_species": {
@@ -12,5 +12,6 @@
       "rows": 40,
       "csv_sha256": "4ade59ae9e8055ee85deb02802844810bd4fe491e21682167cbe83825635ebdb"
     }
-  }
+  },
+  "dataset_version": "v1.1.0"
 }

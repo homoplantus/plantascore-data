@@ -19,4 +19,4 @@ descriptive plant data is included.
 
 ## Latest release
 
-- Dataset version: `1781dd983ba7` (data changed vs previous publish), source release (plantdata_sql): `v1.4.4` — see `RELEASE.md` for row counts and generation time.
+- Dataset version: `v1.1.0` (data changed vs previous publish), source release (plantdata_sql): `v1.4.5` — see `RELEASE.md` for row counts and generation time.

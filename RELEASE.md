@@ -9,13 +9,23 @@ tags:
   - open-data
   - dataset
 pretty_name: Plantascore public dataset
+configs:
+  - config_name: species
+    data_files:
+      - split: train
+        path: data/species/*.parquet
+  - config_name: field_values
+    data_files:
+      - split: train
+        path: data/field_values/*.parquet
 ---
 
 # Plantascore public dataset
 
-- Dataset version: `1781dd983ba7` (content hash of the CSV exports)
-- Source release (plantdata_sql): `v1.4.4`
-- Generated at (UTC): 2026-12-04T16:06:17+00:00
+- Dataset version: `v1.1.0`
+- Content hash: `1781dd983ba7`
+- Source release (plantdata_sql): `v1.4.5`
+- Generated at (UTC): 2026-12-04T16:14:04+00:00
 - Source: `dbt_prod_public_export` schema of the plantdata production database
 
 ## Tables
