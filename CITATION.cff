@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Plantascore — open plant dataset"
+message: "If you use this dataset, please cite it using these metadata."
+type: dataset
+authors:
+  - name: "HomoPlantus contributors"
+repository-code: "https://github.com/homoplantus/plantascore-data"
+url: "https://huggingface.co/datasets/homoplantus/plantascore-data"
+license: CC-BY-4.0
+version: "1.1.0"
+date-released: "2026-12-04"
+keywords:
+  - plants
+  - open data
+  - plant care
+  - dataset
