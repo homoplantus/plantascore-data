@@ -9,7 +9,7 @@ The data is factual and community-maintained — contributions welcome via PR.
 - **Live product & docs:** [homoplantus.com](https://homoplantus.com)
 - **Initiative page:** [plantascore.com](https://plantascore.com)
 - **License:** [CC BY 4.0](LICENSE) — free to use and share, with attribution
-- **Cite as:** see `CITATION.cff` (archived with a DOI on Zenodo)
+- **Cite as:** [![DOI](https://zenodo.org/badge/github/1482124701.svg)](https://doi.org/10.5281/zenodo.24850623) — metadata in `CITATION.cff`; each release has its own version DOI on Zenodo
 
 ## Contents
 
