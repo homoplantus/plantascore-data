@@ -22,9 +22,9 @@ configs:
 
 # Plantascore public dataset
 
-- Dataset version: `v1.1.0`
-- Content hash: `1781dd983ba7`
-- Generated at (UTC): 2026-12-04T16:58:00+00:00
+- Dataset version: `v1.2.0`
+- Content hash: `db5bdf4a2d4c`
+- Generated at (UTC): 2026-12-25T14:31:09+00:00
 
 ## Tables
 
