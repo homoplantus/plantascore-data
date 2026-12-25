@@ -44,4 +44,4 @@ Data: [CC BY 4.0](LICENSE). Export script: MIT. If you reuse the dataset, please
 
 ## Latest release
 
-- Dataset version: `v1.2.0` (data changed vs previous publish), source release (plantdata_sql): `v1.5.0` — see `RELEASE.md` for row counts and generation time.
+- Dataset version: `v1.3.0` (data changed vs previous publish), source release (plantdata_sql): `v1.6.0` — see `RELEASE.md` for row counts and generation time.

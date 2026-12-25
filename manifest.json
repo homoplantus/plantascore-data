@@ -1,15 +1,15 @@
 {
-  "content_hash": "db5bdf4a2d4c",
-  "generated_at": "2026-12-25T14:31:09+00:00",
+  "content_hash": "e09f53fdf2ed",
+  "generated_at": "2026-12-25T22:54:34+00:00",
   "tables": {
     "public_plantascore_species": {
-      "rows": 4180,
-      "csv_sha256": "da3f3eb5d9ab92410f9532f99d0f2e920df334c471e53cb1465d812648ffe368"
+      "rows": 4200,
+      "csv_sha256": "f443bd7c05f444baa434a70c484b54f49c5d018a2e7adefb448278843aa51f57"
     },
     "public_plantascore_field_values": {
-      "rows": 40,
-      "csv_sha256": "4ade59ae9e8055ee85deb02802844810bd4fe491e21682167cbe83825635ebdb"
+      "rows": 41,
+      "csv_sha256": "71d5d7540efe2426dfe963c83894f957e7a6ad9ddb4c1c55cdb603a2b93d937f"
     }
   },
-  "dataset_version": "v1.2.0"
+  "dataset_version": "v1.3.0"
 }

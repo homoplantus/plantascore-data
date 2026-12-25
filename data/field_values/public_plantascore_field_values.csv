@@ -4,6 +4,7 @@ animal_safety_level,generally_safe_minor_concerns,2
 animal_safety_level,moderate_safety_risks,3
 animal_safety_level,significant_safety_risks,4
 animal_safety_level,severe_safety_risks,5
+animal_safety_level,unknown,6
 human_safety_level,safe_for_humans,1
 human_safety_level,minor_safety_concerns,2
 human_safety_level,moderate_safety_concerns,3

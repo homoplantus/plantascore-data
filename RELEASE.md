@@ -22,14 +22,14 @@ configs:
 
 # Plantascore public dataset
 
-- Dataset version: `v1.2.0`
-- Content hash: `db5bdf4a2d4c`
-- Generated at (UTC): 2026-12-25T14:31:09+00:00
+- Dataset version: `v1.3.0`
+- Content hash: `e09f53fdf2ed`
+- Generated at (UTC): 2026-12-25T22:54:34+00:00
 
 ## Tables
 
-- `public_plantascore_species` — 4180 rows (CSV + Parquet)
-- `public_plantascore_field_values` — 40 rows (CSV + Parquet)
+- `public_plantascore_species` — 4200 rows (CSV + Parquet)
+- `public_plantascore_field_values` — 41 rows (CSV + Parquet)
 
 ## Content
 
